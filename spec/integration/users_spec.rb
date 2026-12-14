@@ -5,7 +5,9 @@ require "spec_helper"
 
 RSpec.describe Octoprint::Access::Users do
   include_context "with default Octoprint config"
+
   use_octoprint_server
+
   describe ".list", vcr: { cassette_name: "access/users_list" } do
     it "fetches users from the API" do
       users = described_class.list

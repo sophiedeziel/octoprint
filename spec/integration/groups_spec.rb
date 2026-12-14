@@ -5,7 +5,9 @@ require "spec_helper"
 
 RSpec.describe Octoprint::Access::Groups, type: :integration, vcr: { cassette_name: "access/groups" } do
   include_context "with default Octoprint config"
+
   use_octoprint_server
+
   describe ".list" do
     it "fetches groups from the API" do
       groups = described_class.list

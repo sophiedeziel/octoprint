@@ -3,6 +3,7 @@
 
 RSpec.describe Octoprint::Timelapse, type: :integration do
   include_context "with default Octoprint config"
+
   use_octoprint_server
 
   describe ".get" do
