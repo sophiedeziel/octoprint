@@ -5,7 +5,9 @@ require "spec_helper"
 
 RSpec.describe Octoprint::Access::Permissions, vcr: { cassette_name: "access/permissions" } do
   include_context "with default Octoprint config"
+
   use_octoprint_server
+
   describe ".list" do
     it "fetches permissions from the API" do
       permissions = described_class.list
